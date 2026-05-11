@@ -150,18 +150,20 @@ export default function App() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3">
-              <motion.button 
+              <motion.a 
+                href="/cv.pdf"
+                download="Muhammad_Nabil_Ariq_CV.pdf"
                 whileHover={{ scale: 1.02, backgroundColor: '#7AAACE' }}
                 whileTap={{ scale: 0.98 }}
                 className="bg-brand-dark text-white text-[10px] px-6 py-3 uppercase font-extrabold transition-colors rounded-sm tracking-widest flex items-center justify-center gap-2"
               >
                 <FileText size={14} /> Download CV
-              </motion.button>
+              </motion.a>
               <motion.button 
                 whileHover={{ scale: 1.02, backgroundColor: '#F7F8F0' }}
                 whileTap={{ scale: 0.98 }}
                 className="border border-brand-dark text-brand-dark text-[10px] px-6 py-3 uppercase font-extrabold transition-colors rounded-sm tracking-widest flex items-center justify-center gap-2"
-                onClick={() => window.location.href = 'mailto:schyter4@gmail.com'}
+                onClick={() => window.location.href = 'mailto:m.nabilariq@gmail.com?subject=Inquiry from Portfolio'}
               >
                 <Mail size={14} /> Contact Me
               </motion.button>
@@ -244,10 +246,10 @@ export default function App() {
               <h3 className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand-medium mb-8">Activity_Log</h3>
               <ul className="text-[11px] space-y-4 font-bold">
                 {[
-                  { title: "Head of Committee, National IT Seminar", year: "2025" },
+                  { title: "Head of Committee, National IT Seminar", year: "2026" },
                   { title: "LKS Cyber Security Provincial Competitor", year: "2025" },
                   { title: "GDG Build With AI 2026 Participant", year: "2026" },
-                  { title: "Dicoding Machine Learning Graduate", year: "2024" }
+                  { title: "Dicoding Machine Learning Graduate", year: "2026" }
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start group">
                     <span className="text-brand-light mr-3 group-hover:text-brand-medium transition-colors shrink-0">[+]</span>
@@ -309,14 +311,14 @@ export default function App() {
           &copy; 2026 Muhammad Nabil ‘Ariq <span className="mx-2">|</span> Informatics Student @ UNISNU
         </div>
         <div className="flex space-x-8 font-extrabold tracking-widest uppercase">
-          <a href="#" className="hover:text-brand-light transition-colors group flex items-center gap-1">
+          <a href="https://github.com/NabilAriq" target="_blank" rel="noopener noreferrer" className="hover:text-brand-light transition-colors group flex items-center gap-1">
             <Github size={14} className="opacity-40 group-hover:opacity-100" /> GITHUB
           </a>
-          <a href="#" className="hover:text-brand-light transition-colors group flex items-center gap-1">
-            <Linkedin size={14} className="opacity-40 group-hover:opacity-100" /> LINKEDIN
-          </a>
-          <a href="#" className="hover:text-brand-light transition-colors group flex items-center gap-1">
+          <a href="https://www.instagram.com/m.nabil_ariq?igsh=ZnNpNWMwMDU3azJm" target="_blank" rel="noopener noreferrer" className="hover:text-brand-light transition-colors group flex items-center gap-1">
             <Instagram size={14} className="opacity-40 group-hover:opacity-100" /> INSTAGRAM
+          </a>
+          <a href="mailto:m.nabilariq@gmail.com" className="hover:text-brand-light transition-colors group flex items-center gap-1">
+            <Mail size={14} className="opacity-40 group-hover:opacity-100" /> EMAIL
           </a>
         </div>
       </footer>
